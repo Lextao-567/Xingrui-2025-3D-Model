@@ -1,42 +1,24 @@
-# Xingrui 2025 3D Model | 星瑞 2025 车模
+# 吉利星瑞 2025 · 东方曜望月版｜Geely Xingrui V20
 
-> **V20 released / V20 已发布**  
-> This is an independent fan-made model project. Download the V20 Blender project and GLB model from the [Releases page](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases).
+这是一台可以打开四扇车门、天窗和后备厢的数字星瑞。V20 以 2025 款 2.0T 东方曜·望月版为参考，采用逍遥紫车身和黑色内饰。打开车门，可以近看五个座位的穿孔绒面、头枕弧度、侧翼缝线和 ISOFIX 标识。
 
-[简体中文](#简体中文) · [English](#english)
+## 如何查看模型
 
-## 简体中文
+[查看 V20 发布包](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases) · 选择 `Xingrui-2025-Wangyue-V20.zip`，解压后按用途打开：
 
-这是以 2025 款吉利星瑞 2.0T 东方曜·望月版为参考、由 Leo（GitHub: Lextao-567）主导的个人数字车模项目。V20 包含车辆外观、座舱及座椅细节，在 Blender 中可编辑，并可导出 glTF 2.0 二进制格式（GLB）。开发借助 Codex、ChatGPT（含 Leo 助手）和 Gemini 等 AI 工具。
+- **查看整车和动画**：用支持 glTF 2.0 动画的查看器打开 `Wangyue.glb`，分别播放四扇车门、天窗和后备厢的 6 段动画。
+- **编辑模型**：用 Blender 4.2 LTS 打开 `Wangyue-Interior-20.blend`。工程已内嵌贴图。
 
-模型以此前提供的 2023 款 GeeLauncher 模型为基础继续加工，参考可见外观与内饰。部分结构、皮纹、孔距和尺寸为视觉估算，不是原厂工程数据。并非吉利官方项目，也不用于生产或改装施工。
+## 制作与来源
 
-### 发布内容
+由 [Leo](https://github.com/Lextao-567) 在 2023 款 GeeLauncher 星瑞模型基础上继续制作，使用 Codex、ChatGPT 和 Gemini 辅助开发。部分造型与尺寸根据照片估算。本项目与吉利官方无关，不适用于生产或改装施工。
 
-- Blender V20 可编辑工程（Blender 4.2 LTS）
-- V20 GLB 模型
-- 使用与导出说明、版本更新记录
-
-V20 版本文件见 [Releases](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases)。
-
-### 许可和署名
-
-该目录未授予任何模型再分发许可。原模型、参考图、商标及其他上游资源须按其各自权利和许可处理。详见 [权利清单](docs/RIGHTS-REVIEW.md)。
+上游模型和贴图的再分发许可尚未核实。本项目不授予再分发许可。详见[素材来源与权利说明](docs/RIGHTS-REVIEW.md)。
 
 ## English
 
-An independent, fan-made digital model based on the 2025 Geely Xingrui 2.0T Dongfangyao Wangyue edition, led by Leo (GitHub: Lextao-567), with assistance from Codex, ChatGPT (including the Leo assistant), and Gemini. V20 includes exterior and cabin details. It is editable in Blender and exportable as binary glTF (GLB).
+This independent model of the 2025 Geely Xingrui Wangyue pairs a purple exterior with a black interior. V20 refines all five seats, including the perforated upholstery, stitching and ISOFIX markings. The GLB includes six animations: one for each door, the sunroof and the trunk.
 
-The work derives from a previously supplied 2023 GeeLauncher model. Some geometries and dimensions are visual approximations rather than factory engineering data. It is not an official Geely project and is not intended for production or vehicle modifications.
+[Releases](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases) · Open the GLB in an animation-capable glTF 2.0 viewer or edit the packed project in Blender 4.2 LTS.
 
-### Release contents
-
-- Editable Blender V20 project (Blender 4.2 LTS)
-- V20 GLB model
-- Usage and export notes, version history
-
-Download V20 from the [Releases page](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases).
-
-### License and attribution
-
-No license is granted to redistribute this model. Upstream model, reference imagery, trademarks and other third-party materials retain their respective rights. See [rights review](docs/RIGHTS-REVIEW.md).
+Leo adapted the 2023 GeeLauncher model. This is not an official Geely project or an engineering reference. Upstream redistribution rights remain unverified. No redistribution license is granted.
