@@ -1,7 +1,7 @@
 # Xingrui 2025 3D Model | 星瑞 2025 车模
 
-> **Release preparation / 发布准备中**  
-> This is an independent fan-made model project. Model binaries and preview assets are not distributed until the upstream rights review is complete.
+> **V20 released / V20 已发布**  
+> This is an independent fan-made model project. Download the V20 Blender project and GLB model from the [Releases page](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases).
 
 [简体中文](#简体中文) · [English](#english)
 
@@ -11,16 +11,17 @@
 
 模型以此前提供的 2023 款 GeeLauncher 模型为基础继续加工，参考可见外观与内饰。部分结构、皮纹、孔距和尺寸为视觉估算，不是原厂工程数据。并非吉利官方项目，也不用于生产或改装施工。
 
-### 拟发布内容
+### 发布内容
 
 - Blender V20 可编辑工程（Blender 4.2 LTS）
 - V20 GLB 模型
 - 使用与导出说明、版本更新记录
-- 在权利核验后选择性补充适配车机的轻量版和原创渲染预览
+
+V20 版本文件见 [Releases](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases)。
 
 ### 许可和署名
 
-目前仍处于发布前权利核验阶段；该目录未授予任何模型再分发许可。原模型、参考图、商标及其他上游资源须按其各自权利和许可处理。详见 [权利清单](docs/RIGHTS-REVIEW.md)。
+该目录未授予任何模型再分发许可。原模型、参考图、商标及其他上游资源须按其各自权利和许可处理。详见 [权利清单](docs/RIGHTS-REVIEW.md)。
 
 ## English
 
@@ -28,6 +29,14 @@ An independent, fan-made digital model based on the 2025 Geely Xingrui 2.0T Dong
 
 The work derives from a previously supplied 2023 GeeLauncher model. Some geometries and dimensions are visual approximations rather than factory engineering data. It is not an official Geely project and is not intended for production or vehicle modifications.
 
-Planned deliverables: editable Blender V20, GLB, export instructions, and version history; additional lightweight derivatives and original previews only after clearance.
+### Release contents
 
-The model binaries are not licensed or distributed at this stage. Upstream model, reference imagery, trademarks and other third-party materials retain their respective rights. See [rights review](docs/RIGHTS-REVIEW.md).
+- Editable Blender V20 project (Blender 4.2 LTS)
+- V20 GLB model
+- Usage and export notes, version history
+
+Download V20 from the [Releases page](https://github.com/Lextao-567/Xingrui-2025-3D-Model/releases).
+
+### License and attribution
+
+No license is granted to redistribute this model. Upstream model, reference imagery, trademarks and other third-party materials retain their respective rights. See [rights review](docs/RIGHTS-REVIEW.md).
