@@ -1,0 +1,13 @@
+# Model files are intentionally kept out until redistribution rights are established.
+/pending-assets/
+/models/
+/previews/
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.bin
+*.lod
+*.zip
+.DS_Store
+.env
